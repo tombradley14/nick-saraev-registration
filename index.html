@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Free Webinar | Land Your First Automation Client in 90 Days | Maker School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Lexend',sans-serif !important;background:#0d0d0d !important;color:#e8e8e8 !important;min-height:100vh !important;overflow-x:hidden !important}
+a{color:#008cff !important;text-decoration:none !important}
+
+/* GRID OVERLAY */
+.grid-overlay{position:fixed !important;top:0 !important;left:0 !important;width:100% !important;height:100% !important;background-image:linear-gradient(rgba(0,140,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,140,255,0.03) 1px,transparent 1px) !important;background-size:60px 60px !important;pointer-events:none !important;z-index:0 !important}
+
+/* HEADER */
+.header{position:relative !important;z-index:10 !important;padding:20px 24px !important;display:flex !important;align-items:center !important;justify-content:space-between !important;border-bottom:1px solid rgba(0,140,255,0.1) !important;max-width:1100px !important;margin:0 auto !important;width:100% !important}
+.logo{font-family:'DM Sans',sans-serif !important;font-weight:700 !important;font-size:18px !important;color:#ffffff !important;letter-spacing:-0.3px !important}
+.logo span{color:#008cff !important}
+.header-badge{font-size:12px !important;color:#008cff !important;border:1px solid rgba(0,140,255,0.3) !important;padding:5px 12px !important;border-radius:20px !important;font-weight:500 !important}
+
+/* HERO */
+.hero{position:relative !important;z-index:5 !important;max-width:800px !important;margin:0 auto !important;padding:80px 24px 60px !important;text-align:center !important}
+.free-badge{display:inline-block !important;background:rgba(0,140,255,0.1) !important;border:1px solid rgba(0,140,255,0.3) !important;color:#008cff !important;font-size:13px !important;font-weight:600 !important;padding:6px 16px !important;border-radius:20px !important;margin-bottom:28px !important;letter-spacing:0.5px !important;text-transform:uppercase !important}
+.hero h1{font-family:'DM Sans',sans-serif !important;font-size:clamp(32px,5vw,56px) !important;font-weight:700 !important;line-height:1.1 !important;color:#ffffff !important;margin-bottom:24px !important;letter-spacing:-1px !important}
+.hero h1 em{font-style:normal !important;color:#008cff !important}
+.hero-sub{font-size:18px !important;line-height:1.6 !important;color:#a0a0a0 !important;max-width:600px !important;margin:0 auto 40px !important;font-weight:300 !important}
+
+/* STAT ROW */
+.stat-row{display:flex !important;justify-content:center !important;gap:40px !important;margin-bottom:50px !important;flex-wrap:wrap !important}
+.stat-item{text-align:center !important}
+.stat-num{font-family:'DM Sans',sans-serif !important;font-size:28px !important;font-weight:700 !important;color:#ffffff !important;display:block !important}
+.stat-label{font-size:12px !important;color:#666 !important;text-transform:uppercase !important;letter-spacing:0.5px !important;margin-top:2px !important}
+
+/* FORM BOX */
+.form-box{background:rgba(255,255,255,0.03) !important;border:1px solid rgba(0,140,255,0.15) !important;border-radius:16px !important;padding:40px !important;max-width:520px !important;margin:0 auto !important;position:relative !important}
+.form-box::before{content:'' !important;position:absolute !important;top:0 !important;left:50% !important;transform:translateX(-50%) !important;width:200px !important;height:1px !important;background:linear-gradient(90deg,transparent,#008cff,transparent) !important}
+.form-title{font-family:'DM Sans',sans-serif !important;font-size:20px !important;font-weight:600 !important;color:#ffffff !important;margin-bottom:8px !important;text-align:center !important}
+.form-subtitle{font-size:14px !important;color:#666 !important;text-align:center !important;margin-bottom:28px !important}
+.form-group{margin-bottom:16px !important}
+.form-group label{display:block !important;font-size:12px !important;font-weight:500 !important;color:#888 !important;margin-bottom:8px !important;text-transform:uppercase !important;letter-spacing:0.5px !important}
+.form-group input{width:100% !important;background:rgba(255,255,255,0.05) !important;border:1px solid rgba(255,255,255,0.1) !important;border-radius:8px !important;padding:14px 16px !important;font-family:'Lexend',sans-serif !important;font-size:15px !important;color:#ffffff !important;transition:border-color 0.2s !important;outline:none !important}
+.form-group input:focus{border-color:#008cff !important;background:rgba(0,140,255,0.05) !important}
+.form-group input::placeholder{color:#444 !important}
+.cta-btn{width:100% !important;background:#008cff !important;color:#ffffff !important;border:none !important;border-radius:8px !important;padding:16px !important;font-family:'DM Sans',sans-serif !important;font-size:17px !important;font-weight:700 !important;cursor:pointer !important;margin-top:8px !important;transition:all 0.2s !important;letter-spacing:-0.2px !important;box-shadow:0 0 30px rgba(0,140,255,0.25) !important}
+.cta-btn:hover{background:#0070cc !important;box-shadow:0 0 40px rgba(0,140,255,0.4) !important;transform:translateY(-1px) !important}
+.privacy-note{font-size:12px !important;color:#444 !important;text-align:center !important;margin-top:14px !important}
+
+/* SESSION INFO */
+.session-info{background:rgba(0,140,255,0.05) !important;border:1px solid rgba(0,140,255,0.12) !important;border-radius:10px !important;padding:16px 20px !important;margin-top:20px !important;display:flex !important;gap:20px !important;justify-content:center !important;flex-wrap:wrap !important}
+.session-item{display:flex !important;align-items:center !important;gap:8px !important;font-size:13px !important;color:#a0a0a0 !important}
+.session-icon{font-size:16px !important}
+
+/* WHAT YOU LEARN */
+.section{max-width:800px !important;margin:80px auto !important;padding:0 24px !important;position:relative !important;z-index:5 !important}
+.section-label{font-size:11px !important;font-weight:600 !important;color:#008cff !important;letter-spacing:1.5px !important;text-transform:uppercase !important;margin-bottom:12px !important}
+.section-title{font-family:'DM Sans',sans-serif !important;font-size:clamp(24px,3.5vw,36px) !important;font-weight:700 !important;color:#ffffff !important;margin-bottom:36px !important;letter-spacing:-0.5px !important}
+.learns-grid{display:grid !important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr)) !important;gap:16px !important}
+.learn-card{background:rgba(255,255,255,0.03) !important;border:1px solid rgba(255,255,255,0.07) !important;border-radius:12px !important;padding:24px !important;transition:border-color 0.2s !important}
+.learn-card:hover{border-color:rgba(0,140,255,0.25) !important}
+.learn-num{font-family:'DM Sans',sans-serif !important;font-size:28px !important;font-weight:700 !important;color:#008cff !important;opacity:0.4 !important;display:block !important;margin-bottom:10px !important}
+.learn-title{font-family:'DM Sans',sans-serif !important;font-size:15px !important;font-weight:600 !important;color:#ffffff !important;margin-bottom:6px !important}
+.learn-text{font-size:13px !important;color:#666 !important;line-height:1.5 !important}
+
+/* HOST */
+.host-section{max-width:800px !important;margin:0 auto 80px !important;padding:0 24px !important;position:relative !important;z-index:5 !important}
+.host-card{background:rgba(255,255,255,0.02) !important;border:1px solid rgba(255,255,255,0.07) !important;border-radius:16px !important;padding:40px !important;display:flex !important;gap:32px !important;align-items:flex-start !important;flex-wrap:wrap !important}
+.host-avatar{width:80px !important;height:80px !important;border-radius:50% !important;background:linear-gradient(135deg,#008cff,#0050aa) !important;display:flex !important;align-items:center !important;justify-content:center !important;font-family:'DM Sans',sans-serif !important;font-size:28px !important;font-weight:700 !important;color:#ffffff !important;flex-shrink:0 !important}
+.host-info{flex:1 !important;min-width:200px !important}
+.host-name{font-family:'DM Sans',sans-serif !important;font-size:22px !important;font-weight:700 !important;color:#ffffff !important;margin-bottom:4px !important}
+.host-role{font-size:14px !important;color:#008cff !important;margin-bottom:16px !important}
+.host-bio{font-size:14px !important;color:#888 !important;line-height:1.7 !important;margin-bottom:16px !important}
+.host-stats{display:flex !important;gap:24px !important;flex-wrap:wrap !important}
+.host-stat{font-size:13px !important;color:#666 !important}
+.host-stat strong{color:#a0a0a0 !important;font-weight:600 !important}
+
+/* PROOF STRIP */
+.proof-strip{background:rgba(0,140,255,0.05) !important;border-top:1px solid rgba(0,140,255,0.1) !important;border-bottom:1px solid rgba(0,140,255,0.1) !important;padding:24px !important;text-align:center !important;position:relative !important;z-index:5 !important}
+.proof-strip p{font-size:13px !important;color:#666 !important;max-width:700px !important;margin:0 auto !important;line-height:1.6 !important}
+.proof-strip strong{color:#a0a0a0 !important}
+
+/* GUARANTEE */
+.guarantee-row{display:flex !important;align-items:center !important;gap:12px !important;background:rgba(0,140,255,0.05) !important;border:1px solid rgba(0,140,255,0.15) !important;border-radius:10px !important;padding:16px 20px !important;margin-top:16px !important}
+.guarantee-icon{font-size:20px !important;flex-shrink:0 !important}
+.guarantee-text{font-size:13px !important;color:#888 !important;line-height:1.5 !important}
+.guarantee-text strong{color:#a0a0a0 !important}
+
+/* FOOTER */
+footer{position:relative !important;z-index:5 !important;border-top:1px solid rgba(255,255,255,0.05) !important;padding:24px !important;text-align:center !important}
+footer p{font-size:12px !important;color:#333 !important}
+
+@media(max-width:600px){
+.stat-row{gap:24px !important}
+.host-card{flex-direction:column !important;gap:20px !important}
+.form-box{padding:28px 20px !important}
+.session-info{flex-direction:column !important;gap:12px !important}
+}
+</style>
+</head>
+<body>
+<div class="grid-overlay"></div>
+
+<div style="max-width:1100px;margin:0 auto;position:relative;z-index:10">
+<header class="header">
+  <div class="logo">Maker<span>School</span></div>
+  <div class="header-badge">Free Live Webinar</div>
+</header>
+</div>
+
+<section class="hero">
+  <div class="free-badge">Free Training</div>
+  <h1>Land Your First Automation Client<br>in <em>90 Days</em> Using Make.com and n8n</h1>
+  <p class="hero-sub">The exact 4-step acquisition framework 2,400 Maker School members used to get from zero to their first $1,500-$3,000/month retainer. No code. No agency experience required.</p>
+
+  <div class="stat-row">
+    <div class="stat-item">
+      <span class="stat-num">2,400+</span>
+      <span class="stat-label">Members</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">90-Day</span>
+      <span class="stat-label">Guarantee</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">$0</span>
+      <span class="stat-label">To Attend</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">60 Min</span>
+      <span class="stat-label">Duration</span>
+    </div>
+  </div>
+
+  <div class="form-box">
+    <div class="form-title">Reserve Your Spot</div>
+    <div class="form-subtitle">Seats are limited. Register now to secure your place.</div>
+    <form>
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Your first name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <button type="submit" class="cta-btn">Register for Free &rarr;</button>
+    </form>
+    <p class="privacy-note">No spam. Unsubscribe any time. 100% free.</p>
+
+    <div class="session-info">
+      <div class="session-item"><span class="session-icon">&#128337;</span><span>60 minutes</span></div>
+      <div class="session-item"><span class="session-icon">&#127897;</span><span>Live + Replay available</span></div>
+      <div class="session-item"><span class="session-icon">&#128204;</span><span>Virtual</span></div>
+    </div>
+
+    <div class="guarantee-row">
+      <span class="guarantee-icon">&#128737;</span>
+      <p class="guarantee-text"><strong>90-Day First Client Guarantee.</strong> Join Maker School after this webinar and if you don't land your first automation client in 90 days, you get a full refund. No questions asked.</p>
+    </div>
+  </div>
+</section>
+
+<div class="proof-strip">
+  <p><strong>Third-largest revenue-generating community on Skool.</strong> 2,400 active members. 218 lessons. Make.com + n8n full courses included. $21,000 in software discounts. Weekly live calls with Nick. <strong>$400,000/month peak revenue.</strong></p>
+</div>
+
+<section class="section">
+  <div class="section-label">What You Will Learn</div>
+  <div class="section-title">The 4-Step Client Acquisition Framework</div>
+  <div class="learns-grid">
+    <div class="learn-card">
+      <span class="learn-num">01</span>
+      <div class="learn-title">Pick the Right Automation Niche</div>
+      <p class="learn-text">How to identify the one automation type that local businesses will pay $1,500-$3,000/month for, and how to build a client-ready demo in under 2 hours.</p>
+    </div>
+    <div class="learn-card">
+      <span class="learn-num">02</span>
+      <div class="learn-title">Build the Demo in Make.com</div>
+      <p class="learn-text">Walk through the actual workflow build in real time. No code. No prior automation experience required. The tool is free to start.</p>
+    </div>
+    <div class="learn-card">
+      <span class="learn-num">03</span>
+      <div class="learn-title">Find and Contact 30 Prospects</div>
+      <p class="learn-text">The exact outreach message format that gets responses from business owners who have never heard of Make.com. How to find 30 qualified leads in under an hour.</p>
+    </div>
+    <div class="learn-card">
+      <span class="learn-num">04</span>
+      <div class="learn-title">Close the First Retainer</div>
+      <p class="learn-text">How to price the service ($1,500-$3,000/month), how to structure the proposal, and how to close without a sales background. The framework 2,400 members used.</p>
+    </div>
+    <div class="learn-card">
+      <span class="learn-num">05</span>
+      <div class="learn-title">Why Most People Fail and How to Avoid It</div>
+      <p class="learn-text">The three mistakes that stop 80% of aspiring automation agency owners before they ever send their first cold message. How to skip the mistakes that cost most people 6 months.</p>
+    </div>
+    <div class="learn-card">
+      <span class="learn-num">06</span>
+      <div class="learn-title">Scaling to $5K-$10K/Month</div>
+      <p class="learn-text">Once you have your first client, the exact steps to build a repeatable pipeline. How Maker School members go from first retainer to full-time income in 90 days.</p>
+    </div>
+  </div>
+</section>
+
+<section class="host-section">
+  <div class="section-label">Your Host</div>
+  <div class="host-card">
+    <div class="host-avatar">NS</div>
+    <div class="host-info">
+      <div class="host-name">Nick Saraev</div>
+      <div class="host-role">Founder, Maker School &amp; LeftClick</div>
+      <p class="host-bio">Nick built 1SecondCopy to $100K/month before creating Maker School, now the third-largest revenue-generating community on Skool with 2,400 members. He shares his full P&L publicly: $400,000/month peak profit, $1M+ in 2024. He has spoken alongside Alex Hormozi and Sam Ovens and been featured in Bloomberg and Popular Mechanics.</p>
+      <div class="host-stats">
+        <div class="host-stat"><strong>264K</strong> YouTube Subscribers</div>
+        <div class="host-stat"><strong>447K</strong> Instagram Followers</div>
+        <div class="host-stat"><strong>$400K/mo</strong> Peak Profit</div>
+        <div class="host-stat"><strong>2,400+</strong> Active Members</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="text-align:center;padding-bottom:80px">
+  <div class="section-label">Reserve Your Spot</div>
+  <div class="section-title">This Webinar Is Free.<br>Your First Client Does Not Have to Be.</div>
+  <div class="form-box" style="margin:0 auto">
+    <div class="form-title">Register Now</div>
+    <div class="form-subtitle">One-click registration. Replay available if you cannot attend live.</div>
+    <form>
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Your first name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <button type="submit" class="cta-btn">Claim My Free Spot &rarr;</button>
+    </form>
+    <p class="privacy-note">No spam. Unsubscribe any time.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Maker School. All rights reserved.</p>
+</footer>
+</body>
+</html>
